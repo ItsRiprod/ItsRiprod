@@ -6,7 +6,7 @@ Sorry, try again.
 
                      ./o.                  discord: @riprod 
                    ./sssso-                --------------- 
-                 `:osssssss+-              OS: EndeavourOS Linux x86_64 
+                 `:osssssss+-              OS: Arch Linux x86_64 - Running DriftWM DE or Hyprland
                `:+sssssssssso/.            Host: https://itsriprod.com 
              `-/ossssssssssssso/.          Language: Typescript / Java
            `-/+sssssssssssssssso+:`        Uptime: too long 
